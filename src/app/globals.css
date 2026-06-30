@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap");
+
+:root {
+  --font-main: "Noto Sans JP", sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: 62.5%; /* 16pxの62.5%である10pxに設定 */
+}
+
+h1 {
+  font-size: 1.6rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+}
+
+form {
+  text-align: center;
+}

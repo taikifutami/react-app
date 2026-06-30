@@ -1,0 +1,12 @@
+services:
+  react-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: react-app-container
+    working_dir: /app
+    environment:
+      - NODE_ENV=production
+    tty: true
+    ports:
+      - "3000:3000"

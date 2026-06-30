@@ -1,0 +1,28 @@
+/* ヘッダー全体：背景を画面幅いっぱいに適用 */
+.header {
+  background-color: black;
+  width: 100%;
+  color: white;
+}
+
+/* 中身のコンテンツだけBootstrap風の幅制限＆余白 */
+.nav {
+  padding: 1rem 2rem;
+  font-size: 1.6rem;
+}
+
+/* ナビゲーションリンク */
+.nav-button {
+  font-weight: bold;
+  color: #f0f0f0;
+  display: inline-flex; /* ← inline-block → inline-flex に変更 */
+  justify-content: center; /* ← 横方向中央 */
+  align-items: center; /* ← 縦方向中央 */
+  height: 40px; /* ← 高さを指定（必要に応じて調整） */
+  padding: 0 1rem;
+  text-decoration: none;
+}
+
+.nav-button:hover {
+  color: #ffc107;
+}
